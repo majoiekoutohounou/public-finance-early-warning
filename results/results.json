@@ -1,0 +1,72 @@
+{
+  "gross_saving_bn": {
+    "2019": 10.1,
+    "2020": 8.12,
+    "2021": 12.13,
+    "2022": 12.85,
+    "2023": 8.22,
+    "2024": 5.41,
+    "2025": 7.63
+  },
+  "saving_rate_pct": {
+    "2019": 13.6,
+    "2020": 11.0,
+    "2021": 15.5,
+    "2022": 15.8,
+    "2023": 10.2,
+    "2024": 6.7,
+    "2025": 9.1
+  },
+  "saving_rate_without_paris_pct": {
+    "2021": 16.5,
+    "2022": 16.8,
+    "2023": 10.2,
+    "2024": 7.0,
+    "2025": 9.0
+  },
+  "departments": 97,
+  "below_alert": {
+    "2019": 3,
+    "2020": 5,
+    "2021": 1,
+    "2022": 1,
+    "2023": 12,
+    "2024": 42,
+    "2025": 21
+  },
+  "change_2022_2024_bn": {
+    "revenue_eur": -0.32,
+    "spending_eur": 7.12,
+    "gross_saving_eur": -7.43,
+    "property_tax_eur": -5.48,
+    "social_spending_eur": 4.59,
+    "staff_eur": 1.67
+  },
+  "change_2024_2025_bn": {
+    "revenue_eur": 3.04,
+    "spending_eur": 0.81,
+    "gross_saving_eur": 2.22,
+    "property_tax_eur": 2.37,
+    "social_spending_eur": 0.95,
+    "staff_eur": 0.2
+  },
+  "saving_change_2025_without_property_tax_rebound_bn": -0.15,
+  "shock_departments_below_alert": {
+    "0%": 21,
+    "10%": 34,
+    "20%": 52,
+    "30%": 60
+  },
+  "status_2025": {
+    "0. Below the alert two years running": 17,
+    "1. Below the alert this year": 4,
+    "2. Exposed to a 20% property tax drop": 31,
+    "3. No alert": 45
+  },
+  "traps": {
+    "sum_of_all_lines_2025_bn": 1123.26,
+    "real_spending_2025_bn": 76.31,
+    "spending_growth_2019_pct": 8.4,
+    "spending_growth_2019_without_paris_pct": 1.3
+  }
+}

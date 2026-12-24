@@ -1,0 +1,17 @@
+field,show,type,description_for_the_ai,synonyms
+year,show,Dimension,Accounting year. 2019 to 2025. Never sum.,exercice; period; fiscal year
+department,show,Text,French department. Paris includes the city since 2019.,département; county; territory
+region,show,Text,Region in 2025.,région; area
+area_type,show,Text,rural or urbain or urbain/rural as given by the source.,rural; urban; type
+population,show,Integer,Total population. Use only within one year.,inhabitants; people
+revenue_eur,show,Currency,Operating revenue in euros.,income; recettes; resources
+spending_eur,show,Currency,Operating spending. Already includes social and staff spending.,expenditure; dépenses; costs
+gross_saving_eur,show,Currency,Operating revenue minus operating spending.,épargne brute; savings; surplus
+net_saving_eur,show,Currency,Gross saving minus debt repayment.,épargne nette
+property_tax_eur,show,Currency,Property transfer tax before equalisation.,DMTO; notary fees; housing tax income
+social_spending_eur,show,Currency,Social and intervention spending. Part of spending_eur.,dépenses d'intervention; welfare; aid
+staff_eur,show,Currency,Staff costs. Part of spending_eur.,payroll; salaries; personnel
+debt_eur,show,Currency,Debt at the end of the year. Never add years.,encours de dette; borrowing
+saving_rate_pct,show,Decimal,Gross saving divided by revenue for this row. Never average or sum.,taux d'épargne brute; margin
+below_alert,show,Integer,1 if the saving rate is below 7%. SUM within one year.,at risk; in trouble; alert
+status_2025,show,Text,Group in 2025. Filter year = 2025 before counting.,priority; watch list; category
